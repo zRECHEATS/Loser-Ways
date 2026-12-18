@@ -1,0 +1,114 @@
+{
+    "about":  "Loser Ways mod list. The app reads this file on start: raise \"version\" (or upload a new zip) and installed copies show an update.",
+    "mods":  [
+                 {
+                     "id":  "thai-sub",
+                     "name":  "ม็อดซับไทย GTA6",
+                     "author":  "Art ปืนลม",
+                     "category":  "Language",
+                     "tags":  [
+                                  "featured",
+                                  "popular",
+                                  "gameplay",
+                                  "trending"
+                              ],
+                     "featured":  true,
+                     "description":  "แปลไทยครบ 100% ทั้งเมนู ป้าย ซับไตเติล และบทพูด NPC มีฟอนต์ไทยในตัว ใช้กับ Larp v1.3.0+ และ VODKA (Cr. Art ปืนลม)",
+                     "page":  "https://github.com/zRECHEATS/Loser-Ways",
+                     "source":  {
+                                    "type":  "github-file",
+                                    "repo":  "zRECHEATS/Loser-Ways",
+                                    "branch":  "main",
+                                    "path":  "mods/GTA6-Thai-Mod-v2.3.zip"
+                                },
+                     "version":  "2.3",
+                     "archiveRoot":  "mods",
+                     "files":  [
+                                   "gta6_thai_mod.dll"
+                               ],
+                     "configFolder":  "thai",
+                     "accent":  "#22D3EE",
+                     "accent2":  "#EF4444"
+                 },
+                 {
+                     "id":  "kerosene",
+                     "name":  "Kerosene",
+                     "author":  "ACDevkit",
+                     "category":  "Gameplay",
+                     "tags":  [
+                                  "featured",
+                                  "popular",
+                                  "gameplay"
+                              ],
+                     "description":  "ม็อดเมนูสำหรับโหมดเนื้อเรื่อง: เสกรถ อาวุธ ตัวละคร วาร์ป เปลี่ยนชุด และอีกมาก ใช้ออฟไลน์เท่านั้น (ไฟล์ zip รุ่น larp ใช้กับ VODKA/LMB)",
+                     "page":  "https://github.com/ACDevkit/Kerosene",
+                     "source":  {
+                                    "type":  "github-release",
+                                    "repo":  "ACDevkit/Kerosene",
+                                    "asset":  "-larp.zip"
+                                },
+                     "archiveRoot":  "mods",
+                     "files":  [
+                                   "Kerosene.asi"
+                               ],
+                     "configFolder":  "Kerosene",
+                     "exclude":  [
+                                     "ViceHook.dll",
+                                     "xinput1_4.dll"
+                                 ],
+                     "ifMissing":  [
+                                       "ViceHook.dll"
+                                   ],
+                     "banner":  "{mods}\\Kerosene\\banner.png",
+                     "accent":  "#22D3EE",
+                     "accent2":  "#7C3AED"
+                 },
+                 {
+                     "id":  "mandy-love",
+                     "name":  "Mandy Love",
+                     "author":  "Cosatal",
+                     "category":  "Characters",
+                     "tags":  [
+                                  "gameplay",
+                                  "characters",
+                                  "popular"
+                              ],
+                     "description":  "เล่นทั้งเกมเป็น Mandy แทน Lucia ทั้งตอนเล่น ภารกิจ และคัตซีน ตั้งค่าได้ที่ไฟล์ protagonist-swap.ini (กด = ในเกมเพื่อถอด/ใส่ชุด)",
+                     "page":  "https://github.com/Cosatal/Mandy-love",
+                     "source":  {
+                                    "type":  "github-file",
+                                    "repo":  "Cosatal/Mandy-love",
+                                    "branch":  "main",
+                                    "path":  "mod/mandy-love.asi"
+                                },
+                     "files":  [
+                                   "mandy-love.asi"
+                               ],
+                     "extraFiles":  [
+                                        "protagonist-swap.ini",
+                                        "protagonist-swap.log"
+                                    ],
+                     "accent":  "#F472B6",
+                     "accent2":  "#7C3AED"
+                 },
+                 {
+                     "id":  "vicepeds",
+                     "name":  "VicePeds",
+                     "author":  "libertycity.net",
+                     "category":  "Characters",
+                     "tags":  [
+                                  "gameplay",
+                                  "characters",
+                                  "trending"
+                              ],
+                     "description":  "เล่นเป็นตัวละครไหนก็ได้กว่า 1,400 ตัว และนำเข้าโมเดล 3D ของตัวเอง [VODKA, ViceHook] ต้องดาวน์โหลดเองจากหน้าเว็บ แล้วใช้ปุ่ม \"ติดตั้งจากไฟล์\"",
+                     "page":  "https://libertycity.net/files/gta-6/250319-vicepeds-play-as-any-of-1400-characters.html",
+                     "source":  {
+                                    "type":  "page"
+                                },
+                     "sizeText":  "2.31 MB",
+                     "accent":  "#A855F7",
+                     "accent2":  "#22D3EE"
+                 }
+             ]
+}
